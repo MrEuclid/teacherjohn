@@ -112,14 +112,19 @@
          <a href="https://docs.google.com/document/d/1CtWquQGC3F4kTp12L1owJOodMQ0Dp-aD-eGPK-V30sY/edit?usp=sharing" target="_blank" class="btn btn-info">Smart Maths</a>
 
     <a href = "https://docs.google.com/document/d/1YPN-pLiewTq81Sq3YjJpymzjt7E_9xt78DeBU0c0458/edit?usp=sharing">
-        <button>XAMPP</button></a>  
-
-   
+    <!--
+    <button>XAMPP</button></a>  
+-->
+ <a href="https://rubikscu.be/#play" target="_blank" class="btn btn-success">Rubik's Cube</a>
+ 
+ <a href=" https://www.cubzor.com/simulator/3x3" target="_blank" class="btn btn-warning">Many Cubes</a>
+  
+  
              <a href="https://phet.colorado.edu/" target="_blank" class="btn btn-info">Physics simulations</a>
-
+<!--
              <a href="https://canva.link/mmfqwe8yzjknoyh" target="_blank" class="btn btn-info">Story Report Template</a>
 
-<!--
+
 <a href = "https://docs.google.com/spreadsheets/d/13sNBPCpoLrn6RIAt9VDrZ0n2evLu9dqsuFU-b0n_HyM/edit?usp=sharing">
     Spreadsheet lessons<\a>
 -->

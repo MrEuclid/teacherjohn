@@ -58,8 +58,8 @@
    <a href="ninja/ninja.html" class="btn btn-info">Ninja maths</a>
    <a href="abacus/abacus_target.html" class="btn btn-info">Abacus - learn</a>
    <a href="abacus/abacus.html" class="btn btn-info">Abacus</a>
-      <a href="https://nrich.maths.org/problems/first-connect-three" class="btn btn-info">Connect Three easy</a>
-      <a href="https://nrich.maths.org/problems/connect-three"class="btn btn-info">Connect Three</a>
+      <a href="https://nrich.maths.org/problems/first-connect-three" class="btn btn-info">Connect Three Nrich</a>
+      <a href="connect3/connectThree_two_player.html" class="btn btn-info">Connect 3 - 2 player</a>
 
    <a href="arithmetic/arithmetic.html" class="btn btn-info">Arithmetic</a>
    <a href="https://nrich.maths.org/games/dicey-operations" class="btn btn-info">Dicey operations</a>

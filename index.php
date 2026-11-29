@@ -90,7 +90,7 @@
 
 <a href = "2048Game.html" target = "_blank" class = "btn btn-warning">2048</a>
 
-<a href = "https://teacherjohn.org/twoPlayerGames/factorGameGemini.html" target = "_blank" class = "btn btn-danger">Factor Game</a>
+<a href = "https://docs.google.com/document/d/1RBG42VdpbAmqnZD1FiSVW6oWZ3gXWx31CQbDizBcKBY/edit?usp=sharing" target = "_blank" class = "btn btn-danger">Quest Game</a>
 
 <a href = "https://docs.google.com/document/d/1BRYhm3mkhc9q-fmET0SfBR2eZ8Gw_zZQI5jAe8KQtQc/edit?tab=t.0" target = "_blank" class = "btn btn-primary">Smart Technology G12</a>
 

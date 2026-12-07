@@ -78,28 +78,27 @@
 
 
 <a href = "https://teacherjohn.org/ninja/ninja.html" target = "_blank" class = "btn btn-info">Ninja Maths</a>
-   <a href="arithmetic/arithmetic.html" class="btn btn-info">Arithmetic</a>
+   <a href="connect3/connectThree_two_player.html" class="btn btn-info">Connect 3 - 2 player</a>
 
 
-<a href = "/connect3/connectThree_two_player.html" target = "_blank" class = "btn btn-info">Connect 3</a>
+<a href = "greenLight/greenLightAppJunior.html" target = "_blank" class = "btn btn-info">Greenlight easy</a>
 
 
 
-<a href = "https://teacherjohn.org/24Game/24.html" target = "_blank" class = "btn btn-info">24 Game</a>
-<a href = "https://teacherjohn.org/remainders/remaindersGame.html" target = "_blank" class = "btn btn-success">Remainder Game</a>
--->
-<a href = "https://teacherjohn.org/juniperGreen/jg2.html" target = "_blank" class = "btn btn-warning">Juniper Green</a>
+<a href = "https://teacherjohn.org/jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy G5</a>
+<a href = "https://teacherjohn.org/logic/miniSudoku.html" target = "_blank" class = "btn btn-success">Mini Sudoku/a>
 
-<a href = "https://teacherjohn.org/twoPlayerGames/factorGameGemini.html" target = "_blank" class = "btn btn-danger">Factor Game</a>
+<a href = "2048Game.html" target = "_blank" class = "btn btn-warning">2048</a>
+
+<a href = "https://docs.google.com/document/d/1RBG42VdpbAmqnZD1FiSVW6oWZ3gXWx31CQbDizBcKBY/edit?usp=sharing" target = "_blank" class = "btn btn-danger">Quest Game</a>
 
 <a href = "https://docs.google.com/document/d/1BRYhm3mkhc9q-fmET0SfBR2eZ8Gw_zZQI5jAe8KQtQc/edit?tab=t.0" target = "_blank" class = "btn btn-primary">Smart Technology G12</a>
 
 <a href = "https://docs.google.com/document/d/1CtWquQGC3F4kTp12L1owJOodMQ0Dp-aD-eGPK-V30sY/edit?usp=sharing" target = "_blank" class = "btn btn-primary">Smart Maths</a>
- 
+  <!--
 <a href ="https://teacherjohn.org/images/underwater3.png" >Underwater  </a>
 &nbsp; &nbsp;
 <a href ="https://teacherjohn.org/images/fish75x75.png" >Fish</a>
-
         </div>
 </div>
 
@@ -122,10 +121,10 @@
   
   
              <a href="https://phet.colorado.edu/" target="_blank" class="btn btn-info">Physics simulations</a>
+
+             <a href="https://canva.link/2t9c69gsxftz4gk" target="_blank" class="btn btn-info">Story Report Template</a>
+
 <!--
-             <a href="https://canva.link/mmfqwe8yzjknoyh" target="_blank" class="btn btn-info">Story Report Template</a>
-
-
 <a href = "https://docs.google.com/spreadsheets/d/13sNBPCpoLrn6RIAt9VDrZ0n2evLu9dqsuFU-b0n_HyM/edit?usp=sharing">
     Spreadsheet lessons<\a>
 -->

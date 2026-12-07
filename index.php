@@ -101,12 +101,15 @@
 <a href ="https://teacherjohn.org/images/fish75x75.png" >Fish</a>
         </div>
 </div>
-
+-->
     <div class="row mt-3">
 
  <div class="col-12 text-center">
             <a href="indexTechnology.php" class="btn btn-success">Web apps</a>
             <a href="eBooks/library.php" class="btn btn-warning">eBooks</a>
+            <a href="https://science.teacherjohn.org" class="btn btn-danger">Science</a>
+
+
             <a href="https://lichess.org" target="_blank" class="btn btn-info">Li-chess</a>
             <a href="https://chess.com" target="_blank" class="btn btn-info">chess.com</a>
          <a href="https://docs.google.com/document/d/1CtWquQGC3F4kTp12L1owJOodMQ0Dp-aD-eGPK-V30sY/edit?usp=sharing" target="_blank" class="btn btn-info">Smart Maths</a>

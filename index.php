@@ -95,17 +95,21 @@
 <a href = "https://docs.google.com/document/d/1BRYhm3mkhc9q-fmET0SfBR2eZ8Gw_zZQI5jAe8KQtQc/edit?tab=t.0" target = "_blank" class = "btn btn-primary">Smart Technology G12</a>
 
 <a href = "https://docs.google.com/document/d/1CtWquQGC3F4kTp12L1owJOodMQ0Dp-aD-eGPK-V30sY/edit?usp=sharing" target = "_blank" class = "btn btn-primary">Smart Maths</a>
-
-<a href ="https://studio.code.org/projects/quest_builder/0c9c6204-6dc9-41ba-93d8-54e44f01cba7" target="_blank" class="btn btn-warning">Quest example</a>
-
+  <!--
+<a href ="https://teacherjohn.org/images/underwater3.png" >Underwater  </a>
+&nbsp; &nbsp;
+<a href ="https://teacherjohn.org/images/fish75x75.png" >Fish</a>
         </div>
 </div>
-
+-->
     <div class="row mt-3">
 
  <div class="col-12 text-center">
             <a href="indexTechnology.php" class="btn btn-success">Web apps</a>
             <a href="eBooks/library.php" class="btn btn-warning">eBooks</a>
+            <a href="https://science.teacherjohn.org" class="btn btn-danger">Science</a>
+
+
             <a href="https://lichess.org" target="_blank" class="btn btn-info">Li-chess</a>
             <a href="https://chess.com" target="_blank" class="btn btn-info">chess.com</a>
          <a href="https://docs.google.com/document/d/1CtWquQGC3F4kTp12L1owJOodMQ0Dp-aD-eGPK-V30sY/edit?usp=sharing" target="_blank" class="btn btn-info">Smart Maths</a>
@@ -123,7 +127,10 @@
 
              <a href="https://canva.link/2t9c69gsxftz4gk" target="_blank" class="btn btn-info">Story Report Template</a>
 
-
+<!--
+<a href = "https://docs.google.com/spreadsheets/d/13sNBPCpoLrn6RIAt9VDrZ0n2evLu9dqsuFU-b0n_HyM/edit?usp=sharing">
+    Spreadsheet lessons<\a>
+-->
 </div>
     </div>
 

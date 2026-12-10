@@ -86,7 +86,7 @@
 
 
 <a href = "https://teacherjohn.org/jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy G5</a>
-<a href = "https://teacherjohn.org/logic/miniSudoku.html" target = "_blank" class = "btn btn-success">Mini Sudoku/a>
+<a href = "https://teacherjohn.org/logic/miniSudoku.html" target = "_blank" class = "btn btn-success">Mini Sudoku</a>
 
 <a href = "2048Game.html" target = "_blank" class = "btn btn-warning">2048</a>
 
@@ -95,11 +95,9 @@
 <a href = "https://docs.google.com/document/d/1BRYhm3mkhc9q-fmET0SfBR2eZ8Gw_zZQI5jAe8KQtQc/edit?tab=t.0" target = "_blank" class = "btn btn-primary">Smart Technology G12</a>
 
 <a href = "https://docs.google.com/document/d/1CtWquQGC3F4kTp12L1owJOodMQ0Dp-aD-eGPK-V30sY/edit?usp=sharing" target = "_blank" class = "btn btn-primary">Smart Maths</a>
-  <!--
-<a href ="https://teacherjohn.org/images/underwater3.png" >Underwater  </a>
-&nbsp; &nbsp;
-<a href ="https://teacherjohn.org/images/fish75x75.png" >Fish</a>
--->
+
+<a href ="https://studio.code.org/projects/quest_builder/0c9c6204-6dc9-41ba-93d8-54e44f01cba7" target="_blank" class="btn btn-warning">Quest example</a>
+
         </div>
 </div>
 
@@ -120,7 +118,7 @@
  
  <a href=" https://www.cubzor.com/simulator/3x3" target="_blank" class="btn btn-warning">Many Cubes</a>
   
-  
+  <a href=" https://science.teacherjohn.org" target="_blank" class="btn btn-danger">PIO Science</a>
              <a href="https://phet.colorado.edu/" target="_blank" class="btn btn-info">Physics simulations</a>
 
              <a href="https://canva.link/2t9c69gsxftz4gk" target="_blank" class="btn btn-info">Story Report Template</a>

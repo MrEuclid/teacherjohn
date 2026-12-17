@@ -117,10 +117,14 @@
     <!--
     <button>XAMPP</button></a>  
 -->
+    <!--
  <a href="https://rubikscu.be/#play" target="_blank" class="btn btn-success">Rubik's Cube</a>
  
  <a href=" https://www.cubzor.com/simulator/3x3" target="_blank" class="btn btn-warning">Many Cubes</a>
-  
+
+-->
+  <a href="https://onlinecube.com/3" target="_blank" class="btn btn-winfo">Online Cube</a>
+ 
   
              <a href="https://phet.colorado.edu/" target="_blank" class="btn btn-info">Physics simulations</a>
 

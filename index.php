@@ -86,7 +86,7 @@
 
 
 <a href = "https://teacherjohn.org/jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy G5</a>
-<a href = "https://teacherjohn.org/logic/miniSudoku.html" target = "_blank" class = "btn btn-success">Mini Sudoku/a>
+<a href = "https://teacherjohn.org/logic/miniSudoku.html" target = "_blank" class = "btn btn-success">Mini Sudoku</a>
 
 <a href = "2048Game.html" target = "_blank" class = "btn btn-warning">2048</a>
 

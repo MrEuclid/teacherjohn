@@ -77,10 +77,14 @@
         <button class = "btn btn-danger" title = "Streamlit">Streamlit</button> </a>
 
 
-<a href = "https://teacherjohn.org/ninja/ninja.html" target = "_blank" class = "btn btn-info">Ninja Maths</a>
+<a href = "jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy</a>
+
+
+<a href = "mastermind/masterMindEasy.php" target = "_blank" class = "btn btn-info">Mastermind Easy</a>
    <a href="connect3/connectThree_two_player.html" class="btn btn-info">Connect 3 - 2 player</a>
 
 
+  <a href="ninja/ninja.htmlonhree_two_player.htmnectTl" class="btn btn-info">Connect 3 - 2 player</a>
 <a href = "greenLight/greenLightAppJunior.html" target = "_blank" class = "btn btn-info">Greenlight easy</a>
 
 
@@ -117,12 +121,12 @@
     <!--
     <button>XAMPP</button></a>  
 -->
-    <!--
+    
  <a href="https://rubikscu.be/#play" target="_blank" class="btn btn-success">Rubik's Cube</a>
  
  <a href=" https://www.cubzor.com/simulator/3x3" target="_blank" class="btn btn-warning">Many Cubes</a>
 
--->
+
   <a href="https://onlinecube.com" target="_blank" class="btn btn-winfo">Online Cube</a>
  
   

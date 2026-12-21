@@ -80,8 +80,8 @@
 <a href = "jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy</a>
 
 
-<a href = "mastermind/masterMindEasy.php" target = "_blank" class = "btn btn-info">Mastermind Easy</a>
- 
+<a href = "greenLight/greenLightAppJunior.html" target = "_blank" class = "btn btn-info">Greenlight easy</a>
+
 
 
   <a href="ninja/ninja.html" class="btn btn-info">Ninja</a>

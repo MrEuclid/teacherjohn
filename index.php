@@ -77,18 +77,20 @@
         <button class = "btn btn-danger" title = "Streamlit">Streamlit</button> </a>
 
 
-<a href = "https://teacherjohn.org/ninja/ninja.html" target = "_blank" class = "btn btn-info">Ninja Maths</a>
-   <a href="connect3/connectThree_two_player.html" class="btn btn-info">Connect 3 - 2 player</a>
+<a href = "jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy</a>
 
 
-<a href = "greenLight/greenLightAppJunior.html" target = "_blank" class = "btn btn-info">Greenlight easy</a>
+<a href = "mastermind/masterMindEasy.php" target = "_blank" class = "btn btn-info">Mastermind Easy</a>
+ 
 
 
+  <a href="ninja/ninja.html" class="btn btn-info">Ninja</a>
+<a href = "twoPlayerGames/mu_korere.html" target = "_blank" class = "btn btn-info">Star game</a>
 
-<a href = "https://teacherjohn.org/jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy G5</a>
+
 <a href = "https://teacherjohn.org/logic/miniSudoku.html" target = "_blank" class = "btn btn-success">Mini Sudoku</a>
 
-<a href = "2048Game.html" target = "_blank" class = "btn btn-warning">2048</a>
+
 
 <a href = "https://docs.google.com/document/d/1RBG42VdpbAmqnZD1FiSVW6oWZ3gXWx31CQbDizBcKBY/edit?usp=sharing" target = "_blank" class = "btn btn-danger">Quest Game</a>
 
@@ -117,12 +119,12 @@
     <!--
     <button>XAMPP</button></a>  
 -->
-    <!--
+    
  <a href="https://rubikscu.be/#play" target="_blank" class="btn btn-success">Rubik's Cube</a>
  
  <a href=" https://www.cubzor.com/simulator/3x3" target="_blank" class="btn btn-warning">Many Cubes</a>
 
--->
+
   <a href="https://onlinecube.com" target="_blank" class="btn btn-winfo">Online Cube</a>
  
   

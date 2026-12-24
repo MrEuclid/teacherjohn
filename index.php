@@ -80,8 +80,8 @@
 <a href = "jimmyGame/jimmyMath.html" target = "_blank" class = "btn btn-info">Jimmy</a>
 
 
-<a href = "greenLight/greenLightAppJunior.html" target = "_blank" class = "btn btn-info">Greenlight easy</a>
-
+<a href = "mastermind/masterMindEasy.php" target = "_blank" class = "btn btn-info">Mastermind Easy</a>
+ 
 
 
   <a href="ninja/ninja.html" class="btn btn-info">Ninja</a>
@@ -130,7 +130,8 @@
   
              <a href="https://phet.colorado.edu/" target="_blank" class="btn btn-info">Physics simulations</a>
 
-             <a href="https://science.teacherjohn.org" target="_blank" class="btn btn-info">PIO Science</a>
+           <a href="https://science.teacherjohn.org" target="_blank" class="btn btn-success">PIO Science</a>
+
 
 <!--
 <a href = "https://docs.google.com/spreadsheets/d/13sNBPCpoLrn6RIAt9VDrZ0n2evLu9dqsuFU-b0n_HyM/edit?usp=sharing">
